@@ -1,0 +1,21 @@
+{
+  "name": "musee-fcmh-cartel",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "prepare": "npm run build -w @cartel/shared",
+    "mongo:up": "docker compose up -d mongo",
+    "dev": "concurrently -n api,admin,kiosk -c blue,green,magenta \"npm run dev -w @cartel/api\" \"npm run dev -w @cartel/admin\" \"npm run dev -w @cartel/kiosk\"",
+    "dev:api": "npm run dev -w @cartel/api",
+    "check:dev": "node scripts/check-dev.mjs",
+    "build": "npm run build -w @cartel/shared && npm run build -w @cartel/api && npm run build -w @cartel/admin && npm run build -w @cartel/kiosk",
+    "seed:docx": "npm run seed:docx -w @cartel/api",
+    "seed:quiz": "npm run seed:quiz -w @cartel/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

@@ -1,0 +1,34 @@
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    ports:
+      - "27019:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  api:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.api
+    restart: unless-stopped
+    ports:
+      - "4080:4080"
+    environment:
+      NODE_ENV: production
+      PORT: 4080
+      MONGODB_URI: mongodb://mongo:27017/cartel_museum
+      JWT_SECRET: ${JWT_SECRET:-set-a-strong-secret-in-env}
+      JWT_EXPIRES_IN: 7d
+      CORS_ORIGIN: ${CORS_ORIGIN:-http://localhost:5380,http://127.0.0.1:5380,http://localhost:5381,http://127.0.0.1:5381}
+      UPLOAD_DIR: /app/uploads
+      ADMIN_BOOTSTRAP_EMAIL: ${ADMIN_BOOTSTRAP_EMAIL:-admin@museum.local}
+      ADMIN_BOOTSTRAP_PASSWORD: ${ADMIN_BOOTSTRAP_PASSWORD:-ChangeMe123!}
+    volumes:
+      - api_uploads:/app/uploads
+    depends_on:
+      - mongo
+
+volumes:
+  mongo_data:
+  api_uploads:

@@ -1,0 +1,538 @@
+{
+  "version": 1,
+  "exportedAt": "2026-05-01T08:45:22.504Z",
+  "species": [
+    {
+      "_id": "69f4624d66fdf0cd135c0fb5",
+      "scientificName": "Muraena helena",
+      "__v": 0,
+      "active": true,
+      "audioUrl": "",
+      "commonName": {
+        "fr": "Murène méditerranéenne",
+        "en": "",
+        "ar": ""
+      },
+      "createdAt": "2026-05-01T08:20:29.336Z",
+      "displayOrder": 1,
+      "images": [
+        {
+          "url": "/uploads/f2090110-170d-4eb0-b4ae-f915cedda9e7.jpg",
+          "caption": {
+            "fr": "",
+            "en": "",
+            "ar": ""
+          },
+          "order": 1
+        },
+        {
+          "url": "/uploads/fcd3e6ef-9ff6-409f-95a9-97012d6e4595.png",
+          "caption": {
+            "fr": "",
+            "en": "",
+            "ar": ""
+          },
+          "order": 1
+        },
+        {
+          "url": "/uploads/d8a25ea4-d671-4d56-b216-4d721634866d.png",
+          "caption": {
+            "fr": "",
+            "en": "",
+            "ar": ""
+          },
+          "order": 2
+        }
+      ],
+      "sections": [
+        {
+          "key": "localNames",
+          "title": {
+            "fr": "Noms locaux",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Lamrina ; Murène",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "habitat",
+          "title": {
+            "fr": "Habitat",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Espèce démersale et benthique. Vit dans les crevasses, sous les rochers ou dans les trous des coraux près de la côte, se rencontre généralement entre 100 et 300 m de profondeur.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "size",
+          "title": {
+            "fr": "Taille",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "La longueur totale peut atteindre 150 cm, commune à 80 cm.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "diet",
+          "title": {
+            "fr": "Alimentation",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Espèce piscivore. Elle se nourrit principalement de poissons, mais aussi de crabes et de calmars. Elle attaque rarement à moins d’être provoquée.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "distribution",
+          "title": {
+            "fr": "Répartition géographique",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Mer Méditerranée. Atlantique Est.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "particularity",
+          "title": {
+            "fr": "Particularité",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "La murène possède une mâchoire puissante. Elle peut être considérée comme dangereuse en raison de sa morsure, qui peut être douloureuse et difficile à traiter à cause des bactéries présentes dans sa bouche.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "other",
+          "title": {
+            "fr": "Autres informations",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "La murène a la forme d’un serpent, avec absence des nageoires pectorales et pelviennes. Elle est ovipare, et les œufs sont libérés dans l’eau, où les larves planctoniques se développent avant de devenir des juvéniles et de trouver des habitats rocheux pour continuer leur croissance. Elle est pêchée aux filets maillants et palangres de fond, lignes à main et pièges.",
+            "en": "",
+            "ar": ""
+          }
+        }
+      ],
+      "shortDescription": {
+        "fr": "La murène a la forme d’un serpent, avec absence des nageoires pectorales et pelviennes.",
+        "en": "",
+        "ar": ""
+      },
+      "updatedAt": "2026-05-01T08:42:55.158Z",
+      "videoUrl": ""
+    },
+    {
+      "_id": "69f4624d66fdf0cd135c0fb7",
+      "scientificName": "Conger conger",
+      "__v": 0,
+      "active": true,
+      "audioUrl": "",
+      "commonName": {
+        "fr": "Congre d’Europe",
+        "en": "Congress of Europe",
+        "ar": "الكونغرس الأوروبي"
+      },
+      "createdAt": "2026-05-01T08:20:29.365Z",
+      "displayOrder": 2,
+      "images": [
+        {
+          "url": "/uploads/60b0ddd0-0b1f-4a41-943e-c721afc5d108.jpeg",
+          "caption": {
+            "fr": "",
+            "en": "",
+            "ar": ""
+          },
+          "order": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "localNames",
+          "title": {
+            "fr": "Noms locaux",
+            "en": "Local names",
+            "ar": "الأسماء المحلية\n"
+          },
+          "body": {
+            "fr": "Congre ; Farkh",
+            "en": "Congress ; Farkh\n",
+            "ar": "الكونغرس؛ فرخ"
+          }
+        },
+        {
+          "key": "habitat",
+          "title": {
+            "fr": "Habitat",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Espèce benthique, vit sur les fonds rocheux et sableux du plateau continental, de 0 à 500 m de profondeur et plus.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "size",
+          "title": {
+            "fr": "Taille",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "La longueur totale peut atteindre environ 300 cm ; la taille commune va de 40 à 150 cm.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "diet",
+          "title": {
+            "fr": "Alimentation",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Le congre se nourrit de poissons, de crustacés et de céphalopodes.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "distribution",
+          "title": {
+            "fr": "Répartition géographique",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Mer Méditerranée. Façade est de l’océan Atlantique, du sud de l’Islande jusqu’à la Norvège. Mer Noire.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "particularity",
+          "title": {
+            "fr": "Particularité",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Les congres d’Europe sont rarement observés de jour en milieu naturel et ils ne se reproduisent qu’une fois au cours de leur vie, puis meurent après la reproduction.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "other",
+          "title": {
+            "fr": "Autres informations",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Le congre d’Europe a un corps très allongé gris bleu foncé, le dos généralement brun terne ou gris, et ses yeux sont bien développés. Durant la période de reproduction, qui s’étend de juillet à septembre, la femelle s’immerge dans le sable, entourée par un ou deux mâles. Elle y dépose entre 3 et 8 millions d’ovules, immédiatement fécondés. La maturité sexuelle du congre est atteinte entre 5 et 15 ans. Il est pêché aux sennes de plage, chaluts, filets maillants et palangres de fond, ainsi qu’aux pièges et lignes à main.",
+            "en": "",
+            "ar": ""
+          }
+        }
+      ],
+      "shortDescription": {
+        "fr": "Le congre d’Europe a un corps très allongé gris bleu foncé, au dos généralement brun terne ou gris, avec des yeux bien développés.",
+        "en": "The European conger eel has a very elongated dark blue-grey body, with a back that is usually dull brown or grey, and well-developed eyes.\n",
+        "ar": "يتميز ثعبان البحر الأوروبي بجسم طويل جداً بلون أزرق رمادي داكن، وظهر عادة ما يكون بني باهت أو رمادي، وعيون متطورة.\n"
+      },
+      "updatedAt": "2026-05-01T08:36:45.687Z",
+      "videoUrl": ""
+    },
+    {
+      "_id": "69f4624d66fdf0cd135c0fb9",
+      "scientificName": "Epinephelus marginatus",
+      "__v": 0,
+      "active": true,
+      "audioUrl": "",
+      "commonName": {
+        "fr": "Mérou brun",
+        "en": "",
+        "ar": ""
+      },
+      "createdAt": "2026-05-01T08:20:29.373Z",
+      "displayOrder": 3,
+      "images": [
+        {
+          "url": "/uploads/ad5672e4-5563-4931-89f6-132f5567436e.jpeg",
+          "caption": {
+            "fr": "",
+            "en": "",
+            "ar": ""
+          },
+          "order": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "localNames",
+          "title": {
+            "fr": "Noms locaux",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Mérou",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "habitat",
+          "title": {
+            "fr": "Habitat",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Espèce démersale de fonds rocheux et sableux entourés de zostères et de posidonies ; de 8 à 300 m de profondeur ; commune jusqu’à 50 m de profondeur.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "size",
+          "title": {
+            "fr": "Taille",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Jusqu’à 150 cm ; la longueur commune se situe entre 30 et 90 cm.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "diet",
+          "title": {
+            "fr": "Alimentation",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Carnivore. Il se nourrit principalement de poissons, de céphalopodes et de crustacés.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "distribution",
+          "title": {
+            "fr": "Répartition géographique",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Méditerranée. Atlantique Est.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "particularity",
+          "title": {
+            "fr": "Particularité",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Le mérou brun est un hermaphrodite successif de type protogyne : il naît femelle, puis certains individus deviennent mâles vers l’âge de 9 à 14 ans.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "other",
+          "title": {
+            "fr": "Autres informations",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Couleur brun-rouille à brun foncé, souvent marbrée de taches jaunes ou blanches, nageoires arrondies et tête massive. La fécondation est externe. Il se reproduit en été, principalement entre juin et septembre. Espèce à croissance lente, à maturité sexuelle tardive, ce qui la rend vulnérable. Au Maroc, la pêche au mérou est interdite saisonnièrement du 1er juillet au 31 août.",
+            "en": "",
+            "ar": ""
+          }
+        }
+      ],
+      "shortDescription": {
+        "fr": "Couleur brun-rouille à brun foncé, souvent marbrée de taches jaunes ou blanches, avec nageoires arrondies et tête massive.",
+        "en": "",
+        "ar": ""
+      },
+      "updatedAt": "2026-05-01T08:39:03.808Z",
+      "videoUrl": ""
+    },
+    {
+      "_id": "69f4624d66fdf0cd135c0fbb",
+      "scientificName": "Charonia lampas",
+      "__v": 0,
+      "active": true,
+      "audioUrl": "",
+      "commonName": {
+        "fr": "Triton noueux",
+        "en": "",
+        "ar": ""
+      },
+      "createdAt": "2026-05-01T08:20:29.381Z",
+      "displayOrder": 4,
+      "images": [
+        {
+          "url": "/uploads/94579843-fda3-4134-9fea-f1eb9ae5bcf5.jpeg",
+          "caption": {
+            "fr": "",
+            "en": "",
+            "ar": ""
+          },
+          "order": 1
+        }
+      ],
+      "sections": [
+        {
+          "key": "habitat",
+          "title": {
+            "fr": "Habitat",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Vit sur les fonds rocheux, vaseux ou les zones d’herbiers marins, occupant principalement l’étage infralittoral et le plateau continental, jusqu’aux zones supérieures de la pente. Elle est retrouvée à des profondeurs variant de quelques mètres à environ 700 mètres.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "size",
+          "title": {
+            "fr": "Taille",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "La longueur de la coquille peut atteindre jusqu’à 40 cm, commune de 20 cm à 30 cm.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "diet",
+          "title": {
+            "fr": "Alimentation",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Il se nourrit de plancton, de mollusques, de crustacés, d’étoiles de mer et d’algues.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "distribution",
+          "title": {
+            "fr": "Répartition géographique",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Atlantique depuis le sud de l’Irlande jusqu’à l’ouest de l’Afrique, Manche orientale et Méditerranée.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "particularity",
+          "title": {
+            "fr": "Particularité",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Historiquement, les coquilles de triton noueux ont été utilisées comme instruments de musique, sous forme de trompes, dans certaines cultures maritimes.",
+            "en": "",
+            "ar": ""
+          }
+        },
+        {
+          "key": "other",
+          "title": {
+            "fr": "Autres informations",
+            "en": "",
+            "ar": ""
+          },
+          "body": {
+            "fr": "Le triton noueux a un corps trapu de couleur rouge-orangé et une tête portant deux tentacules jaunes avec deux anneaux bruns à brun-noirâtre. C’est une coquille de très grande taille, en forme de fuseau. La fécondation est interne. L’accouplement a lieu dans des eaux profondes, souvent au printemps ou en été. Le triton noueux est ovipare ; les femelles déposent leurs œufs sous la forme de gros cocons spongieux. Le triton peut vivre jusqu’à 40 ans. Il est pêché aux chaluts et filets maillants de fond.",
+            "en": "",
+            "ar": ""
+          }
+        }
+      ],
+      "shortDescription": {
+        "fr": "Le triton noueux possède une grande coquille fusiforme et peut vivre jusqu’à 40 ans.",
+        "en": "",
+        "ar": ""
+      },
+      "updatedAt": "2026-05-01T08:39:36.258Z",
+      "videoUrl": ""
+    }
+  ],
+  "cartels": [
+    {
+      "_id": "69f4626366fdf0cd135c0fcf",
+      "number": "1",
+      "active": true,
+      "defaultLang": "fr",
+      "history": [],
+      "ipAddress": "",
+      "label": "Cartel_001",
+      "macAddress": "",
+      "mode": "test",
+      "speciesIds": [
+        "69f4624d66fdf0cd135c0fb7",
+        "69f4624d66fdf0cd135c0fb9",
+        "69f4624d66fdf0cd135c0fbb",
+        "69f4624d66fdf0cd135c0fb5"
+      ],
+      "updatedAt": "2026-05-01T08:42:56.318Z"
+    }
+  ],
+  "users": [
+    {
+      "email": "admin@museum.local",
+      "passwordHash": "$2a$12$3mjZpGnc9kulb7qNG7ND6OehkhO6V0TwBrU3zZGhfcmiomi5RSwJa",
+      "role": "admin"
+    }
+  ]
+}
